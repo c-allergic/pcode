@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(typst compile:*)",
+      "Bash(ls:*)",
+      "Bash(open:*)"
+    ]
+  }
+}
